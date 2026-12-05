@@ -10,9 +10,10 @@ license = "BSD-3-Clause"
 author = "Developer"
 author_email = "dev@example.com"
 
-[tool.briefcase.app.virusprank]
+[tool.briefcase.app.yoursurprise]
 formal_name = "System Security"
 description = "Harmless popup prank"
-sources = ["src/virusprank"]
+sources = ["src/yoursurprise"]
 requires = ["toga-iOS~=0.4.5"]
+
 
