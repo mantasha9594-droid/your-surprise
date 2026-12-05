@@ -16,4 +16,3 @@ description = "Harmless popup prank"
 sources = ["src/yoursurprise"]
 requires = ["toga-iOS~=0.4.5"]
 
-
