@@ -35,9 +35,9 @@ class VirusPrank(toga.App):
 
     async def trigger_popups(self):
         messages = [
-            ("⚠️ SYSTEM ALERT", "Trojan.iOS.Generic detected in memory."),
+            ("⚠️ SYSTEM ALERT", "Trojan.iOS.Generic detected in system memory."),
             ("🚨 CRITICAL ERROR", "System files are being encrypted... 14%"),
-            ("❌ ACCESS DENIED", "Firewall disabled. Uploading photos to remote server..."),
+            ("❌ ACCESS DENIED", "Firewall disabled. Uploading files to remote server..."),
             ("💀 FATAL EXCEPTION", "Device override initiated. Do not turn off phone."),
         ]
 
@@ -48,4 +48,4 @@ class VirusPrank(toga.App):
                 await asyncio.sleep(0.1)
 
 def main():
-    return VirusPrank()
+    return VirusPrank(
